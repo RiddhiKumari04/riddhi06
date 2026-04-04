@@ -104,6 +104,9 @@ I am a **3rd-year BTech CSE student** specialized in building high-performance b
         <li><b>Tech:</b> Java, Spring Boot, PostgreSQL, JWT.</li>
         <li><b>Core:</b> Multi-threaded processing and automated audit logging.</li>
       </ul>
+      <a href="https://bank-simulator-e13c.onrender.com" target="_blank">
+        <img src="https://img.shields.io/badge/Live_Deployment-3b82f6?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo"/>
+      </a>
     </td>
   </tr>
 </table>
